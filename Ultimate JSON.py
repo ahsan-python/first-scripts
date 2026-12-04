@@ -9,3 +9,10 @@ if os.path.exists(DATA):
 else:  
     return {}
   
+#Making dictionary
+def dictionary(records , FILE):
+  while True:
+      record_type = input("Enter (workout/meal:").strip().lower()
+          if record_type in ("workout","meal"):
+            break
+          print("Enter a "workout" or "meal".")
