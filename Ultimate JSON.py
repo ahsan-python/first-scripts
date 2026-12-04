@@ -21,4 +21,13 @@ def dictionary(records , FILE):
          if Title:
            break
          print("Title cannot be empty")
-      
+  while True:
+        try:
+         Calories = float(input("Enter calories:")
+            if Calories <=0
+                print("Calories should be greater then zero.")
+                continue
+            break  
+        except ValueError: 
+          
+                         
