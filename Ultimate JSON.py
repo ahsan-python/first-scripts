@@ -16,3 +16,9 @@ def dictionary(records , FILE):
           if record_type in ("workout","meal"):
             break
           print("Enter a "workout" or "meal".")
+  while True:
+        Title = input("Enter the title:").strip()
+         if Title:
+           break
+         print("Title cannot be empty")
+      
