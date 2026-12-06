@@ -1,5 +1,5 @@
 def reset_habits(habit_dict):
-    """Reset all habits back to zero."""
+     """Reset all habits back to zero."""
     for habit in habit_dict:
         habit_dict[habit] = 0
     print("[+] All habits have been reset back to zero. Fresh start!")
