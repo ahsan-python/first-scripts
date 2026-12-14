@@ -10,4 +10,11 @@ class Bank_Account:
             print("Added some credentials to the account")
         else:
             print("No money added")
-            
+
+    def withdraw(self, amount)
+        if amount > 0 and amount <= self.balance
+            self.balance -= amount
+            print(f"{amount} has been withdraw")
+        else:
+            print("Insufficent funds.")
+        
