@@ -2,4 +2,12 @@ class Bank_Account:
     def __init__(self , owner , balance)
         self.owner = owner
         self.balance = balance
-      
+
+    def deposit(self , amount):
+        if amount > 0:
+            amount = amount + 1
+            self.balance += amount
+            print("Added some credentials to the account")
+        else:
+            print("No money added")
+            
