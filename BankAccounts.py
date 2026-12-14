@@ -17,4 +17,7 @@ class Bank_Account:
             print(f"{amount} has been withdraw")
         else:
             print("Insufficent funds.")
+
+    def get_balance(self)
+        return self.balance
         
