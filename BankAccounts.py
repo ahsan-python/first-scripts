@@ -1,7 +1,12 @@
 import json
 import os
 DATA = "Customer1_details.json"
-
+def load_accounts(filepath: str = DATA)->dict:
+    if not os.path.exists(filepath):
+        return {}
+    with open(filepath, "r", encoding="utf-8")as f:
+        content = f.read().strip()
+    return json.load(content) if content else {}
 
 class Bank_Account:
     def __init__(self , owner , balance)
