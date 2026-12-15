@@ -1,3 +1,8 @@
+import json
+import os
+DATA = "Customer1_details.json"
+
+
 class Bank_Account:
     def __init__(self , owner , balance)
         self.owner = owner
