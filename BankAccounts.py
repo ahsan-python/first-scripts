@@ -7,7 +7,9 @@ def load_accounts(filepath: str = DATA)->dict:
     with open(filepath, "r", encoding="utf-8")as f:
         content = f.read().strip()
     return json.load(content) if content else {}
-
+def save_accounts(accounts_data: dict,filepath: str = DATA)->None:
+    with open(filepath, "w", encoding="utf-8")as f:
+        json.dump(accounts_data, f, indent = 4)
 class Bank_Account:
     def __init__(self , owner , balance)
         self.owner = owner
