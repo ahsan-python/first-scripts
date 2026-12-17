@@ -10,8 +10,10 @@ def load_accounts(filepath: str = DATA)->dict:
 def save_accounts(accounts_data: dict,filepath: str = DATA)->None:
     with open(filepath, "w", encoding="utf-8")as f:
         json.dump(accounts_data, f, indent = 4)
+
 class Bank_Account:
-    def __init__(self , owner , balance)
+    def __init__(self , acc_id : str,owner: str , balance : float = 0)
+        self.acc_id = acc_id
         self.owner = owner
         self.balance = balance
 
