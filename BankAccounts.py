@@ -7,6 +7,7 @@ def load_accounts(filepath: str = DATA)->dict:
     with open(filepath, "r", encoding="utf-8")as f:
         content = f.read().strip()
     return json.load(content) if content else {}
+
 def save_accounts(accounts_data: dict,filepath: str = DATA)->None:
     with open(filepath, "w", encoding="utf-8")as f:
         json.dump(accounts_data, f, indent = 4)
@@ -17,13 +18,13 @@ class Bank_Account:
         self.owner = owner
         self.balance = balance
 
-    def deposit(self , amount):
-        if amount > 0:
-            amount = amount + 1
+    def deposit(self , amount : float = 0):
+        if amount > 0:           
             self.balance += amount
-            print("Added some credentials to the account")
+            print(f"{amount} deposited. New balance = {self.balance}")
         else:
-            print("No money added")
+            print("Invalid deposit amount. Enter a value greater than 0.")
+
 
     def withdraw(self, amount)
         if amount > 0 and amount <= self.balance
