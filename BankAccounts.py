@@ -36,4 +36,8 @@ class Bank_Account:
 
     def get_balance(self) -> float:
         return self.balance
-        
+    def to_dict(self)-> dict:
+        return{
+               "owner" : self.owner,
+               "balance": self.balance,
+        }
