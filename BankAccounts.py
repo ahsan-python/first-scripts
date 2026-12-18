@@ -26,13 +26,14 @@ class Bank_Account:
             print("Invalid deposit amount. Enter a value greater than 0.")
 
 
-    def withdraw(self, amount)
-        if amount > 0 and amount <= self.balance
+    def withdraw(self, amount : float)->None:
+       if amount < 0:         
+            print("Invalid withdrawl amount. Add a value greater then 0.")
+       elif amount <= self.balance:
             self.balance -= amount
-            print(f"{amount} has been withdraw")
-        else:
-            print("Insufficent funds.")
-
+           print(f"{amount} has been withdrawn. New balance: {self.balance}")
+       else:
+           print("Insufficent funds.")
     def get_balance(self)
         return self.balance
         
