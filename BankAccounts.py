@@ -13,7 +13,7 @@ def save_accounts(accounts_data: dict,filepath: str = DATA)->None:
         json.dump(accounts_data, f, indent = 4)
 
 class Bank_Account:
-    def __init__(self , acc_id : str,owner: str , balance : float = 0)
+    def __init__(self , acc_id : str,owner: str , balance : float = 0):
         self.acc_id = acc_id
         self.owner = owner
         self.balance = balance
