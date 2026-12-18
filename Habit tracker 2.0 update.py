@@ -1,9 +1,9 @@
 def reset_habits(habit_dict):
      """Reset all habits back to zero."""
-    for habit in habit_dict:
+        for habit in habit_dict:
         habit_dict[habit] = 0
-    print("[+] All habits have been reset back to zero. Fresh start!")
-    return habit_dict
+            print("[+] All habits have been reset back to zero. Fresh start!")
+            return habit_dict
 
 
 def show_progress(habit_dict):
