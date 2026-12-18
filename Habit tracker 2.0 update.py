@@ -29,7 +29,10 @@ def habit_tracker() -> None:
                 "Enter a Habit ('Gym', 'Coding', 'Studying'), type 'reset' "
                 "to clear all, or 'exit' to quit: "
             ).strip()
-        except (KeyboardInterrupt, EOFError):
+        except KeyboardInterrupt:
+            print("\nPlease type 'exit' to quit.")
+            continue
+        except EOFError:
             print("\nExiting Habit tracker.")
             break
 
