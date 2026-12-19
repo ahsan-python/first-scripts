@@ -41,3 +41,9 @@ class Bank_Account:
                "owner" : self.owner,
                "balance": self.balance,
         }
+    @classmethod
+    def from dict(cls , acc_id = str, data : dict)->"Bank_Account":
+        return cls(
+            acc_id=acc_id,
+            data=cls.get_("balance",0)
+        )
