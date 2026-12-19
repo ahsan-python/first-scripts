@@ -42,7 +42,7 @@ class Bank_Account:
                "balance": self.balance,
         }
     @classmethod
-    def from dict(cls , acc_id = str, data : dict)->"Bank_Account":
+    def from_dict(cls , acc_id : str, data : dict)->"Bank_Account":
         return cls(
             acc_id=acc_id,
             balance=data.get("balance",0)
