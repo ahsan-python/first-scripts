@@ -45,5 +45,5 @@ class Bank_Account:
     def from dict(cls , acc_id = str, data : dict)->"Bank_Account":
         return cls(
             acc_id=acc_id,
-            data=cls.get_("balance",0)
+            balance=data.get("balance",0)
         )
