@@ -47,10 +47,8 @@ class Bank_Account:
             acc_id=acc_id,
             balance=data.get("balance",0)
         )
-records = load_accounts() # checks data from old regiter and puts them in a register named as registers.
-if "ACC1001" in records: 
-    customer1 = Bank_Account.from_dict("ACC1001" , records["ACC1001"]) # if old data presents. It stores them in class Bank_Accounts in a form of an object.
-else:
-    customer1 = Bank_Account("ACC1001" , "Zain" , 5000) #if not present. It creates a new bank Account on zain and gives zain's account a unique ID for representation,
-    records["ACC1001"] = customer1.to_dict() # stores the object from records in form of a dictionary.
-    save_accounts(records) # saves the new records.
+class Bank_system: # a complete different system that check and switches new members 
+    def init(self, filepath : str = DATA):
+        self.filepath = filepath
+        self.records = load_accounts() 
+        
