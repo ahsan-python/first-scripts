@@ -61,9 +61,13 @@ class Bank_system: # a complete different system that check and switches new mem
         return account
 
    def deposit(self, acc_id : str , amount : float)-> Bank_Account:
-       account = self.get_or_create(acc_id , 5000.0)
+       account = self.get_or_create(acc_id)
        account.deposit(amount)
        self.records[acc_id] = account.to_dict()
        save_accounts(self.records , self.filepath)
        return account
-       
+  def withdraw(self , acc_id : str , amount : float )-> Bank_Account:
+      account = self.get_or_create(acc_id)
+      self.records[acc_id] = accout.to_dict()
+      save_accounts(self.records , self.filepath)
+      return account
