@@ -53,8 +53,7 @@ class Bank_system: # a complete different system that check and switches new mem
         self.records = load_accounts() 
     def get_or_create(self, acc_id : str , owner : str , balance : float = 0.0)->Bank_Account:
         if acc_id in self.records
-            return Bank_Account.from_dict(self.records, self.records[acc_id])
-        
+            raise ValueError(f"Account {acc_id} already exists.")        
         account = Bank_Account(acc_id , owner , balance)
         self.records = account.to_dict()
         save_accounts(self.records , self.filepath)
