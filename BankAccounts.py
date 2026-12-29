@@ -57,7 +57,7 @@ class Bank_Account:
         )
 
 
-class Bank_system:  # a complete different system that checks and switches new members
+class Bank_system:  # a complete different system that check and switches new members
     def __init__(self, filepath: str = DATA):
         self.filepath = filepath
         self.records = load_accounts(self.filepath)
